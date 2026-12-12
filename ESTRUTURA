@@ -1,0 +1,23 @@
+Estrutura do Repositório
+
+```text
+dio-medusa-bruteforce-lab/
+├── README.md
+├── wordlists/
+│   ├── usuarios_ftp.txt
+│   ├── senhas_ftp.txt
+│   ├── usuarios_dvwa.txt
+│   ├── senhas_dvwa.txt
+│   ├── usuarios_smb.txt
+│   └── senhas_spray_smb.txt
+├── scripts/
+│   └── run_ftp_audit.sh
+└── images/
+    ├── 01_vbox_rede_host_only.png
+    ├── 02_nmap_ftp_porta_21.png
+    ├── 03_medusa_forca_bruta_ftp.png
+    ├── 04_validacao_acesso_ftp.png
+    ├── 05_dvwa_security_low.png
+    ├── 06_medusa_web_form_dvwa.png
+    ├── 07_enum4linux_usuarios_smb.png
+    └── 08_medusa_smb_password_spraying.png
